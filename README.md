@@ -2,7 +2,7 @@
 Aplikasi berbasis desktop yang dirancang untuk melakukan analisis sentimen otomatis pada berbagai dataset dari platform digital seperti YouTube, Instagram, dan Twitter. Proyek ini mengintegrasikan teknik Machine Learning tingkat lanjut dengan antarmuka grafis (GUI) untuk memudahkan pengolahan data bahasa alami (NLP).
 
 🌟 Fitur Unggulan
-🤖 Hybrid Ensemble Model: Menggunakan teknik Soft Voting yang menggabungkan kekuatan Multinomial Naive Bayes dan Logistic Regression untuk mencapai performa prediksi optimal.
+🤖 Hybrid Ensemble Model: Menggunakan teknik Soft Voting yang menggabungkan kekuatan Multinomial Naive Bayes dan Logistic Regression untuk mencapai performa prediksi optimal dengan Vektorisasi TF-IDF dan Countvectorizer.
 
 🛠️ Robust Preprocessing Pipeline:
 
